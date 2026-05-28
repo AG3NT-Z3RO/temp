@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" width="760" height="580">
+  <foreignObject x="0" y="0" width="100%" height="100%">
+    <html xmlns="http://www.w3.org/1999/xhtml">
+      <head><meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:transparent; }
+
+  .wrap {
+    width:760px;
+    padding:14px 36px;
+    margin:0 auto;
+  }
+
+  .title {
+    font-family:'JetBrains Mono',monospace;
+    font-size:24px;
+    font-weight:700;
+    color:#2d7a06;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    text-align:center;
+    margin-bottom:28px;
+  }
+
+  /* ── ACTORS ROW ── */
+  .actors {
+    display:grid;
+    grid-template-columns:100px 1fr 100px;
+    align-items:end;
+    margin-bottom:8px;
+  }
+
+  .actor {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+  }
+
+  .actor-icon {
+    width:60px;
+    height:60px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+  }
+
+  .actor-icon.client { background:rgba(47,128,237,0.2); border:1.5px solid rgba(47,128,237,0.2); }
+  .actor-icon.ap { background:rgba(93,163,14,0.2); border:1.5px solid rgba(93,163,14,0.2); }
+
+  .actor-label {
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+  }
+
+  .actor-label.cl { color:#1a5eb8; }
+  .actor-label.al { color:#3d7a00; }
+
+  .actor-sub {
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    color:#1e2a3a;
+  }
+
+  .middle-space { /* empty center column */ }
+
+  /* ── VERTICAL LIFELINES ── */
+  .sequence {
+    display:grid;
+    grid-template-columns:100px 1fr 100px;
+    width:100%;
+    position:relative;
+  }
+
+  .lifeline {
+    position:absolute;
+    top:0;
+    bottom:0;
+    width:2px;
+  }
+
+  .lifeline-left  { left:50px;  background:#2f80ed; }
+  .lifeline-right { right:50px; background:#5da30e; }
+
+  /* ── MESSAGE ROW ── */
+  .msg-row {
+    grid-column:1 / -1;
+    display:grid;
+    grid-template-columns:100px 1fr 100px;
+    align-items:center;
+    padding:10px 0;
+    position:relative;
+  }
+
+  .msg-content {
+    grid-column:2;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    position:relative;
+    z-index:1;
+  }
+
+  /* Full-width line spanning lifeline to lifeline */
+  .msg-line {
+    position:absolute;
+    left:52px;
+    right:52px;
+    height:2px;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:0;
+  }
+
+  .msg-line.right { background:#2f80ed; }
+  .msg-line.left  { background:#5da30e; }
+
+  /* Vertical offset for two-arrow rows */
+  .top-arrow    { top:calc(50% - 6px); }
+  .bottom-arrow { top:calc(50% + 6px); }
+
+  /* Arrowheads — tip lands exactly at inner edge of lifeline */
+  .msg-line.right::after {
+    content:'';
+    position:absolute;
+    right:0px;
+    top:-3px;
+    border-left:6px solid #2f80ed;
+    border-top:4px solid transparent;
+    border-bottom:4px solid transparent;
+  }
+
+  .msg-line.left::after {
+    content:'';
+    position:absolute;
+    left:0px;
+    top:-3px;
+    border-right:6px solid #5da30e;
+    border-top:4px solid transparent;
+    border-bottom:4px solid transparent;
+  }
+
+  /* Message label */
+  .msg-label-box {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:6px 14px;
+    border-radius:8px;
+    border:1px solid rgba(0,0,0,0.2);
+    background:rgba(0,0,0,0.2);
+    width:100%;
+    box-sizing:border-box;
+  }
+
+  .msg-num {
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    font-weight:700;
+    flex-shrink:0;
+  }
+
+  .msg-emoji { font-size:16px; flex-shrink:0; }
+
+  .msg-text {
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    line-height:1.4;
+    color:#1e2a3a;
+  }
+
+  .msg-text strong { font-weight:700; }
+
+  /* Step colors */
+  .step1 .msg-num { background:rgba(47,128,237,0.12); color:#1a5eb8; }
+  .step1 .msg-text strong { color:#1a5eb8; }
+  .step1 .msg-label-box { border-color:rgba(47,128,237,0.3); background-color:#fff; background-image:linear-gradient(rgba(47,128,237,0.5),rgba(47,128,237,0.5)); }
+
+  .step2 .msg-num { background:rgba(0,168,130,0.12); color:#007a5e; }
+  .step2 .msg-text strong { color:#007a5e; }
+  .step2 .msg-label-box { border-color:rgba(0,168,130,0.3); background-color:#fff; background-image:linear-gradient(rgba(0,168,130,0.5),rgba(0,168,130,0.5)); }
+
+  .step3 .msg-num { background:rgba(93,163,14,0.12); color:#3d7a00; }
+  .step3 .msg-text strong { color:#3d7a00; }
+  .step3 .msg-label-box { border-color:rgba(93,163,14,0.3); background-color:#fff; background-image:linear-gradient(rgba(93,163,14,0.5),rgba(93,163,14,0.5)); }
+
+  .step4 .msg-num { background:rgba(200,160,20,0.12); color:#8a7000; }
+  .step4 .msg-text strong { color:#8a7000; }
+  .step4 .msg-label-box { border-color:rgba(200,160,20,0.3); background-color:#fff; background-image:linear-gradient(rgba(200,160,20,0.5),rgba(200,160,20,0.5)); }
+
+  .step5 .msg-num { background:rgba(162,89,255,0.12); color:#6b3daa; }
+  .step5 .msg-text strong { color:#6b3daa; }
+  .step5 .msg-label-box { border-color:rgba(162,89,255,0.3); background-color:#fff; background-image:linear-gradient(rgba(162,89,255,0.5),rgba(162,89,255,0.5)); }
+
+  /* ── NOTE BOX ── */
+  .note-box {
+    margin-top:20px;
+    padding:12px 16px;
+    border-radius:8px;
+    border:1px solid rgba(47,128,237,0.2);
+    background:rgba(47,128,237,0.2);
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .note-icon { font-size:16px; flex-shrink:0; margin-top:1px; }
+
+  .note-text {
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    color:#6b7a99;
+    line-height:1.65;
+  }
+
+  .note-text strong { color:#1a5eb8; font-weight:600; }
+
+  /* ── BADGE ── */
+  .badge-row { display:flex; justify-content:center; margin-top:20px; }
+  .badge {
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:8px 22px;
+    border-radius:18px;
+    background:rgba(93,163,14,0.2);
+    border:1px solid rgba(93,163,14,0.2);
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    font-weight:600;
+    color:#3d7a00;
+  }
+
+  /* Glow track */
+  .glow-track {
+    position:absolute;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:0;
+    overflow:hidden;
+  }
+
+  .glow-orb {
+    position:absolute;
+    left:50px;
+    top:0;
+    width:0;
+    height:0;
+    box-shadow:
+      0 0 20px 12px rgba(93,163,14,0.15),
+      0 0 45px 22px rgba(93,163,14,0.06);
+    animation: flow-down 4.5s ease-in-out infinite;
+    opacity:0;
+  }
+
+  @keyframes flow-down {
+    0%   { top:-40px; opacity:0; }
+    8%   { opacity:1; }
+    85%  { opacity:1; }
+    100% { top:100%; opacity:0; }
+  }
+
+</style>
+
+      </head>
+      <body style="background:transparent;margin:0;padding:0;display:flex;justify-content:center;width:760px;">
+
+<div class="wrap">
+
+  <div class="title">WI-FI ASSOCIATION PROCESS</div>
+
+  <!-- Actors -->
+  <div class="actors">
+    <div class="actor">
+      <div class="actor-icon client">📱</div>
+      <span class="actor-label cl">Client Device</span>
+    </div>
+    <div class="middle-space"></div>
+    <div class="actor">
+      <div class="actor-icon ap">📡</div>
+      <span class="actor-label al">Access Point</span>
+    </div>
+  </div>
+
+  <!-- Sequence Diagram -->
+  <div class="sequence">
+    <!-- Lifelines -->
+    <div class="lifeline lifeline-left"></div>
+    <div class="lifeline lifeline-right"></div>
+
+    <!-- Glow -->
+    <div style="grid-column:1/-1;grid-row:1/span 100;position:relative;pointer-events:none;">
+      <div class="glow-track"><div class="glow-orb"></div></div>
+    </div>
+
+    <!-- Step 1: Scan -->
+    <div class="msg-row step1">
+      <div class="msg-line right"></div>
+      <div class="msg-content">
+        <div class="msg-label-box">
+          <div class="msg-num">1</div>
+          <span class="msg-emoji">🔍</span>
+          <div class="msg-text"><strong>Scan</strong> — Device scans for available networks</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2: Select & Associate -->
+    <div class="msg-row step2">
+      <div class="msg-line right"></div>
+      <div class="msg-content">
+        <div class="msg-label-box">
+          <div class="msg-num">2</div>
+          <span class="msg-emoji">📋</span>
+          <div class="msg-text"><strong>Select &amp; Associate</strong> — Device selects SSID and sends association request</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Authenticate -->
+    <div class="msg-row step3">
+      <div class="msg-line right top-arrow"></div>
+      <div class="msg-line left bottom-arrow"></div>
+      <div class="msg-content">
+        <div class="msg-label-box">
+          <div class="msg-num">3</div>
+          <span class="msg-emoji">🔐</span>
+          <div class="msg-text"><strong>Authenticate</strong> — Identity verification between client and AP</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4: Key Exchange -->
+    <div class="msg-row step4">
+      <div class="msg-line right top-arrow"></div>
+      <div class="msg-line left bottom-arrow"></div>
+      <div class="msg-content">
+        <div class="msg-label-box">
+          <div class="msg-num">4</div>
+          <span class="msg-emoji">🔑</span>
+          <div class="msg-text"><strong>Key Exchange</strong> — Encryption keys are established</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5: Transmit -->
+    <div class="msg-row step5">
+      <div class="msg-line right top-arrow"></div>
+      <div class="msg-line left bottom-arrow"></div>
+      <div class="msg-content">
+        <div class="msg-label-box">
+          <div class="msg-num">5</div>
+          <span class="msg-emoji">📡</span>
+          <div class="msg-text"><strong>Transmit</strong> — Secure data transmission begins</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Note about auth order -->
+  <div class="note-box">
+    <span class="note-icon">ℹ️</span>
+    <div class="note-text">
+      <strong>Note:</strong> The order of steps 2 and 3 can vary. <strong>Open networks and WPA/WPA2-Personal</strong> use Open System Authentication where the device authenticates first, then associates. <strong>WPA/WPA2-Enterprise (802.1X)</strong> does it the other way: the device associates first, then a login server checks the user's identity.
+    </div>
+  </div>
+
+
+</div>
+
+      </body>
+    </html>
+  </foreignObject>
+</svg>

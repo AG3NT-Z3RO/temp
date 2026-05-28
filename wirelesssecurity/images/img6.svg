@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560">
+  <foreignObject x="0" y="0" width="100%" height="100%">
+    <html xmlns="http://www.w3.org/1999/xhtml">
+      <head><meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:transparent; }
+
+  .wrap {
+    width:820px;
+    padding:14px 32px 24px;
+    margin:0 auto;
+  }
+
+  .title {
+    font-family:'JetBrains Mono',monospace;
+    font-size:24px;
+    font-weight:700;
+    color:#a3ea2a;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    text-align:center;
+    margin-bottom:24px;
+  }
+
+  table {
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    font-family:'JetBrains Mono',monospace;
+    border-radius:10px;
+    overflow:hidden;
+    border:1.5px solid #000;
+  }
+
+  thead th {
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:21px 16px;
+    text-align:left;
+    background:#334a09;
+    color:#a3ea2a;
+    border-bottom:1.5px solid #000;
+  }
+
+  tbody td {
+    font-size:12px;
+    padding:14px 16px;
+    color:#333;
+    border-bottom:1px solid #000;
+    vertical-align:top;
+    line-height:1.55;
+  }
+
+  tbody tr:last-child td {
+    border-bottom:none;
+  }
+
+  tbody tr:hover td {
+    background:rgba(47,128,237,0.1);
+  }
+
+  /* Protocol badge */
+  .proto-badge {
+    display:inline-block;
+    font-size:12px;
+    font-weight:700;
+    padding:4px 12px;
+    border-radius:5px;
+    white-space:nowrap;
+  }
+
+  .proto-wep { background:rgba(255,68,68,0.15); color:#c0392b; }
+  .proto-wpa { background:rgba(255,140,66,0.15); color:#b86a2e; }
+  .proto-wpa2 { background:rgba(93,163,14,0.15); color:#3d7a00; }
+  .proto-wpa3 { background:rgba(47,128,237,0.15); color:#1a5eb8; }
+
+  /* Status pill */
+  .status-pill {
+    display:inline-block;
+    font-size:10px;
+    font-weight:700;
+    padding:3px 10px;
+    border-radius:4px;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+  }
+
+  .status-broken { background:rgba(255,68,68,0.15); color:#c0392b; }
+  .status-deprecated { background:rgba(255,140,66,0.15); color:#b86a2e; }
+  .status-current { background:rgba(93,163,14,0.15); color:#3d7a00; }
+  .status-latest { background:rgba(47,128,237,0.15); color:#1a5eb8; }
+
+  /* Encryption pill */
+  .enc-pill {
+    display:inline-block;
+    font-size:10px;
+    font-weight:600;
+    padding:3px 8px;
+    border-radius:4px;
+    background:rgba(0,0,0,0.06);
+    color:#555;
+  }
+
+  .detail {
+    font-size:11px;
+    color:#555;
+    line-height:1.6;
+  }
+</style>
+
+      </head>
+      <body style="background:transparent;margin:0;padding:0;display:flex;justify-content:center;width:820px;">
+
+<div class="wrap">
+
+  <div class="title">WI-FI SECURITY PROTOCOLS</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Protocol</th>
+        <th>Encryption</th>
+        <th>Status</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="proto-badge proto-wep">WEP</span></td>
+        <td><span class="enc-pill">RC4</span></td>
+        <td><span class="status-pill status-broken">Broken</span></td>
+        <td><span class="detail">An early security protocol now considered insecure. Its weaknesses stem from the use of the RC4 stream cipher combined with short, reused initialisation vectors (IVs), making it possible to recover the encryption key by capturing enough traffic.</span></td>
+      </tr>
+      <tr>
+        <td><span class="proto-badge proto-wpa">WPA</span></td>
+        <td><span class="enc-pill">RC4 + TKIP</span></td>
+        <td><span class="status-pill status-deprecated">Deprecated</span></td>
+        <td><span class="detail">Introduced to address the major security flaws in WEP, primarily by implementing TKIP (Temporal Key Integrity Protocol) to improve key management. Still relies on RC4 but with stronger key handling.</span></td>
+      </tr>
+      <tr>
+        <td><span class="proto-badge proto-wpa2">WPA2</span></td>
+        <td><span class="enc-pill">AES-CCMP</span></td>
+        <td><span class="status-pill status-current">Widely Used</span></td>
+        <td><span class="detail">A significant improvement that replaced TKIP with AES-based encryption (CCMP). Remains the most widely deployed security protocol in both enterprise and consumer networks today.</span></td>
+      </tr>
+      <tr>
+        <td><span class="proto-badge proto-wpa3">WPA3</span></td>
+        <td><span class="enc-pill">AES-GCMP</span></td>
+        <td><span class="status-pill status-latest">Recommended</span></td>
+        <td><span class="detail">The latest security protocol, providing enhanced protection against password-based attacks through Simultaneous Authentication of Equals (SAE) and stronger encryption with 192-bit security in enterprise mode.</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+      </body>
+    </html>
+  </foreignObject>
+</svg>

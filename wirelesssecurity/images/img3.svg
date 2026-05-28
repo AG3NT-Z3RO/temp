@@ -1,0 +1,147 @@
+<svg viewBox="0 0 900 475" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap');
+    text { font-family: 'JetBrains Mono', 'Courier New', monospace, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif; }
+  </style>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!--            2.4 GHz PANEL                  -->
+  <!-- ══════════════════════════════════════════ -->
+  <rect x="30" y="10" width="385" height="440" rx="12" fill="rgba(0,212,170,0.2)" stroke="rgba(0,212,170,0.2)" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="55" y="55" fill="#00d4aa" font-size="38" font-weight="700">2.4</text>
+  <text x="148" y="55" fill="#00d4aa" font-size="16" opacity="0.7">GHz</text>
+  <text x="55" y="73" fill="#6b7a99" font-size="11">Lower Frequency Band</text>
+
+  <!-- Properties -->
+  <!-- 1 -->
+  <rect x="50" y="95" width="28" height="28" rx="7" fill="rgba(0,212,170,0.3)"/>
+  <foreignObject x="50" y="95" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">📶</div></foreignObject>
+  <text x="90" y="107" fill="#6b7a99" font-size="11"><tspan x="90" dy="0">Longer range and better penetration</tspan><tspan x="90" dy="13">through walls, floors, and obstacles</tspan></text>
+
+  <!-- 2 -->
+  <rect x="50" y="141" width="28" height="28" rx="7" fill="rgba(0,212,170,0.3)"/>
+  <foreignObject x="50" y="141" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">📊</div></foreignObject>
+  <text x="90" y="153" fill="#6b7a99" font-size="11">Only 3 non-overlapping channels (1, 6, 11)</text>
+
+  <!-- 3 -->
+  <rect x="50" y="187" width="28" height="28" rx="7" fill="rgba(0,212,170,0.3)"/>
+  <foreignObject x="50" y="185" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">⚠️</div></foreignObject>
+  <text x="90" y="199" fill="#6b7a99" font-size="11"><tspan x="90" dy="0">More prone to interference from</tspan><tspan x="90" dy="13">Bluetooth, microwaves, other Wi-Fi</tspan></text>
+
+  <!-- 4 -->
+  <rect x="50" y="233" width="28" height="28" rx="7" fill="rgba(0,212,170,0.3)"/>
+  <foreignObject x="50" y="229" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">🐢</div></foreignObject>
+  <text x="90" y="249" fill="#6b7a99" font-size="11">Lower maximum throughput</text>
+
+  <!-- 5 -->
+  <rect x="50" y="279" width="28" height="28" rx="7" fill="rgba(0,212,170,0.3)"/>
+  <foreignObject x="50" y="279" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">🌐</div></foreignObject>
+  <text x="90" y="291" fill="#6b7a99" font-size="11">Better for IoT devices and distant connections</text>
+
+  <!-- Separator -->
+  <line x1="50" y1="325" x2="395" y2="325" stroke="rgba(0,212,170,0.7)" stroke-width="1"/>
+
+  <!-- Comparison Bars -->
+  <!-- Range -->
+  <text x="120" y="351" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">RANGE</text>
+  <rect x="130" y="343" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="130" y="343" width="234" height="8" rx="4" fill="url(#grad24)"/>
+
+  <!-- Speed -->
+  <text x="120" y="375" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">SPEED</text>
+  <rect x="130" y="367" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="130" y="367" width="91" height="8" rx="4" fill="url(#grad24)"/>
+
+  <!-- Penetration -->
+  <text x="120" y="399" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">PENETRATION</text>
+  <rect x="130" y="391" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="130" y="391" width="221" height="8" rx="4" fill="url(#grad24)"/>
+
+  <!-- Congestion -->
+  <text x="120" y="423" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">CONGESTION</text>
+  <rect x="130" y="415" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="130" y="415" width="208" height="8" rx="4" fill="url(#grad24)"/>
+
+  <!-- ══════════════════════════════════ -->
+  <!--            VS DIVIDER             -->
+  <!-- ══════════════════════════════════ -->
+  <rect x="430" y="210" width="40" height="30" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="450" y="230" text-anchor="middle" fill="#6b7a99" font-size="11" font-weight="700" letter-spacing="1">VS</text>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!--              5 GHz PANEL                  -->
+  <!-- ══════════════════════════════════════════ -->
+  <rect x="485" y="10" width="385" height="440" rx="12" fill="rgba(255,140,66,0.2)" stroke="rgba(255,140,66,0.2)" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="510" y="55" fill="#ff8c42" font-size="38" font-weight="700">5</text>
+  <text x="545" y="55" fill="#ff8c42" font-size="16" opacity="0.7">GHz</text>
+  <text x="510" y="73" fill="#6b7a99" font-size="11">Higher Frequency Band</text>
+
+  <!-- Properties -->
+  <!-- 1 -->
+  <rect x="505" y="95" width="28" height="28" rx="7" fill="rgba(255,140,66,0.3)"/>
+  <foreignObject x="505" y="95" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">📶</div></foreignObject>
+  <text x="545" y="107" fill="#6b7a99" font-size="11"><tspan x="545" dy="0">Shorter range and weaker penetration</tspan><tspan x="545" dy="13">through physical obstacles</tspan></text>
+
+  <!-- 2 -->
+  <rect x="505" y="141" width="28" height="28" rx="7" fill="rgba(255,140,66,0.3)"/>
+  <foreignObject x="505" y="141" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">📊</div></foreignObject>
+  <text x="545" y="153" fill="#6b7a99" font-size="11"><tspan x="545" dy="0">23+ non-overlapping channels,</tspan><tspan x="545" dy="13">significantly reducing congestion</tspan></text>
+
+  <!-- 3 -->
+  <rect x="505" y="187" width="28" height="28" rx="7" fill="rgba(255,140,66,0.3)"/>
+  <foreignObject x="505" y="187" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">✅</div></foreignObject>
+  <text x="545" y="199" fill="#6b7a99" font-size="11"><tspan x="545" dy="0">Less interference from other devices</tspan><tspan x="545" dy="13">due to less crowded spectrum</tspan></text>
+
+  <!-- 4 -->
+  <rect x="505" y="233" width="28" height="28" rx="7" fill="rgba(255,140,66,0.3)"/>
+  <foreignObject x="505" y="233" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">🚀</div></foreignObject>
+  <text x="545" y="249" fill="#6b7a99" font-size="11">Higher maximum throughput and speed</text>
+
+  <!-- 5 -->
+  <rect x="505" y="279" width="28" height="28" rx="7" fill="rgba(255,140,66,0.3)"/>
+  <foreignObject x="505" y="277" width="28" height="28"><div xmlns="http://www.w3.org/1999/xhtml" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;">🎮</div></foreignObject>
+  <text x="545" y="291" fill="#6b7a99" font-size="11"><tspan x="545" dy="0">Ideal for high-bandwidth streaming,</tspan><tspan x="545" dy="13">gaming, and video calls</tspan></text>
+
+  <!-- Separator -->
+  <line x1="505" y1="325" x2="850" y2="325" stroke="rgba(255,140,66,0.7)" stroke-width="1"/>
+
+  <!-- Comparison Bars -->
+  <!-- Range -->
+  <text x="575" y="351" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">RANGE</text>
+  <rect x="585" y="343" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="585" y="343" width="104" height="8" rx="4" fill="url(#grad5)"/>
+
+  <!-- Speed -->
+  <text x="575" y="375" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">SPEED</text>
+  <rect x="585" y="367" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="585" y="367" width="234" height="8" rx="4" fill="url(#grad5)"/>
+
+  <!-- Penetration -->
+  <text x="575" y="399" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">PENETRATION</text>
+  <rect x="585" y="391" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="585" y="391" width="91" height="8" rx="4" fill="url(#grad5)"/>
+
+  <!-- Congestion -->
+  <text x="575" y="423" text-anchor="end" fill="#6b7a99" font-size="9" letter-spacing="0.5">CONGESTION</text>
+  <rect x="585" y="415" width="260" height="8" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="585" y="415" width="65" height="8" rx="4" fill="url(#grad5)"/>
+
+  <!-- ══════════════════════════════════ -->
+  <!--            GRADIENTS              -->
+  <!-- ══════════════════════════════════ -->
+  <defs>
+    <linearGradient id="grad24" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d4aa"/>
+      <stop offset="100%" stop-color="#00d4aa" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="grad5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff8c42"/>
+      <stop offset="100%" stop-color="#ff8c42" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+</svg>

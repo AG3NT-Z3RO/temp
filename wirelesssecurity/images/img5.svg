@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 590" width="820" height="590">
+  <foreignObject x="0" y="0" width="100%" height="100%">
+    <html xmlns="http://www.w3.org/1999/xhtml">
+      <head><meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:transparent; }
+
+  .wrap {
+    width:820px;
+    padding:14px 32px 14px;
+    margin:0 auto;
+  }
+
+  .title {
+    font-family:'JetBrains Mono',monospace;
+    font-size:24px;
+    font-weight:700;
+    color:#a3ea2a;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    text-align:center;
+    margin-bottom:24px;
+  }
+
+  /* ── TABLE ── */
+  table {
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    font-family:'JetBrains Mono',monospace;
+    border-radius:10px;
+    overflow:hidden;
+    border:1.5px solid #000;
+  }
+
+  thead th {
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:21px 16px;
+    text-align:left;
+    background:#334a09;
+    color:#a3ea2a;
+    border-bottom:1.5px solid #000;
+  }
+
+  tbody td {
+    font-size:12px;
+    padding:14px 16px;
+    color:#333;
+    border-bottom:1px solid #000;
+    vertical-align:top;
+    line-height:1.55;
+  }
+
+  tbody tr:last-child td {
+    border-bottom:none;
+  }
+
+  tbody tr:hover td {
+    background:rgba(47,128,237,0.1);
+  }
+
+  /* Standard badge */
+  .std-badge {
+    display:inline-block;
+    font-size:11px;
+    font-weight:700;
+    padding:4px 10px;
+    border-radius:5px;
+    white-space:nowrap;
+  }
+
+  .std-legacy { background:rgba(150,150,150,0.2); color:#666; }
+  .std-4 { background:rgba(0,168,130,0.2); color:#007a5e; }
+  .std-5 { background:rgba(93,163,14,0.2); color:#3d7a00; }
+  .std-6 { background:rgba(47,128,237,0.2); color:#1a5eb8; }
+  .std-7 { background:rgba(162,89,255,0.2); color:#6b3daa; }
+
+  /* Generation label */
+  .gen-label {
+    font-size:11px;
+    font-weight:600;
+  }
+
+  .gen-none { color:#999; font-style:italic; }
+  .gen-4 { color:#007a5e; }
+  .gen-5 { color:#3d7a00; }
+  .gen-6 { color:#1a5eb8; }
+  .gen-7 { color:#6b3daa; }
+
+  /* Frequency pills */
+  .freq-pill {
+    display:inline-block;
+    font-size:10px;
+    font-weight:600;
+    padding:3px 8px;
+    border-radius:4px;
+    margin-right:4px;
+  }
+
+  .freq-24 { background:rgba(0,168,130,0.2); color:#007a5e; }
+  .freq-5 { background:rgba(255,140,66,0.2); color:#b86a2e; }
+  .freq-6 { background:rgba(47,128,237,0.2); color:#1a5eb8; }
+
+  /* Key improvement text */
+  .improvement {
+    font-size:11px;
+    color:#777;
+    line-height:1.5;
+  }
+
+  /* Year */
+  .year {
+    font-size:11px;
+    color:#777;
+    font-weight:600;
+  }
+
+  /* ── NOTE ── */
+  .note {
+    margin-top:16px;
+    padding:10px 14px;
+    border-radius:8px;
+    border:1px solid rgba(47,128,237,0.15);
+    background:rgba(47,128,237,0.2);
+    display:flex;
+    align-items:flex-start;
+    gap:8px;
+  }
+
+  .note-icon { font-size:14px; flex-shrink:0; margin-top:1px; }
+
+  .note-text {
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    color:#555;
+    line-height:1.6;
+  }
+
+  .note-text strong { color:#1a5eb8; font-weight:600; }
+
+  /* ── ENTERPRISE NOTE ── */
+  .enterprise-row td {
+  }
+
+  .common-tag {
+    display:inline-block;
+    font-size:9px;
+    font-weight:600;
+    padding:2px 7px;
+    border-radius:3px;
+    background:rgba(93,163,14,0.2);
+    color:#3d7a00;
+    margin-left:6px;
+    vertical-align:middle;
+  }
+</style>
+
+      </head>
+      <body style="background:transparent;margin:0;padding:0;display:flex;justify-content:center;width:820px;">
+
+<div class="wrap">
+
+  <div class="title">IEEE 802.11 WI-FI STANDARDS</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Standard</th>
+        <th>Generation</th>
+        <th>Year</th>
+        <th>Frequency</th>
+        <th>Key Improvement</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="std-badge std-legacy">802.11</span></td>
+        <td><span class="gen-label gen-none">—</span></td>
+        <td><span class="year">1997</span></td>
+        <td><span class="freq-pill freq-24">2.4 GHz</span></td>
+        <td><span class="improvement">First Wi-Fi standard (2 Mbps); not widely adopted</span></td>
+      </tr>
+      <tr>
+        <td><span class="std-badge std-legacy">802.11b</span></td>
+        <td><span class="gen-label gen-none">—</span></td>
+        <td><span class="year">1999</span></td>
+        <td><span class="freq-pill freq-24">2.4 GHz</span></td>
+        <td><span class="improvement">First widely adopted standard (11 Mbps)</span></td>
+      </tr>
+      <tr>
+        <td><span class="std-badge std-legacy">802.11g</span></td>
+        <td><span class="gen-label gen-none">—</span></td>
+        <td><span class="year">2003</span></td>
+        <td><span class="freq-pill freq-24">2.4 GHz</span></td>
+        <td><span class="improvement">Improved speed (54 Mbps), backward compatible with 802.11b</span></td>
+      </tr>
+      <tr>
+        <td><span class="std-badge std-4">802.11n</span></td>
+        <td><span class="gen-label gen-4">Wi-Fi 4</span></td>
+        <td><span class="year">2009</span></td>
+        <td><span class="freq-pill freq-24">2.4 GHz</span> <span class="freq-pill freq-5">5 GHz</span></td>
+        <td><span class="improvement">Dual-band support, MIMO, up to 600 Mbps</span></td>
+      </tr>
+      <tr class="enterprise-row">
+        <td><span class="std-badge std-5">802.11ac</span></td>
+        <td><span class="gen-label gen-5">Wi-Fi 5</span> <span class="common-tag">Common</span></td>
+        <td><span class="year">2013</span></td>
+        <td><span class="freq-pill freq-5">5 GHz</span></td>
+        <td><span class="improvement">Faster speeds (up to 6.9 Gbps), MU-MIMO, 5 GHz only</span></td>
+      </tr>
+      <tr class="enterprise-row">
+        <td><span class="std-badge std-6">802.11ax</span></td>
+        <td><span class="gen-label gen-6">Wi-Fi 6 / 6E</span> <span class="common-tag">Common</span></td>
+        <td><span class="year">2021</span></td>
+        <td><span class="freq-pill freq-24">2.4 GHz</span> <span class="freq-pill freq-5">5 GHz</span> <span class="freq-pill freq-6">6 GHz</span></td>
+        <td><span class="improvement">High Efficiency (HE); OFDMA, up to 9.6 Gbps, designed for dense environments</span></td>
+      </tr>
+      <tr>
+        <td><span class="std-badge std-7">802.11be</span></td>
+        <td><span class="gen-label gen-7">Wi-Fi 7</span></td>
+        <td><span class="year">2024</span></td>
+        <td><span class="freq-pill freq-24">2.4 GHz</span> <span class="freq-pill freq-5">5 GHz</span> <span class="freq-pill freq-6">6 GHz</span></td>
+        <td><span class="improvement">Extremely High Throughput (EHT); Multi-Link Operation, 320 MHz channels, up to 46 Gbps</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+
+</div>
+
+      </body>
+    </html>
+  </foreignObject>
+</svg>
